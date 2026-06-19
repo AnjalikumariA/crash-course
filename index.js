@@ -6,5 +6,5 @@ function sayName(){
 }
 
 function isAbove18(){
-    return age >= 18
+    return a + num1
 }
